@@ -1,5 +1,5 @@
-//Write a C program that demonstrates the use of relational operators ( <, <=, >, >=, ==, != ).
-//The program should prompt the user to enter two integer values and compare the two numbers using each of the six relational operators.
+/*Write a C program that demonstrates the use of relational operators ( <, <=, >, >=, ==, != ).
+The program should prompt the user to enter two integer values and compare the two numbers using each of the six relational operators.*/
 
 #include <stdio.h>
 int main() {
