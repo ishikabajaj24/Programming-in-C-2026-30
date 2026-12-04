@@ -1,0 +1,21 @@
+//Write a C program that reads a string 'str' from the user and copies it to another string using the in-built strcpy() function.
+
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+	char src[100];  // Source string
+	char dest[100]; // Destination string
+	
+	// Input string from the user
+    fgets(src, sizeof(src), stdin);
+    
+    //Type your content here
+	strcpy(dest, src);
+    
+    
+	// Print the copied string
+	printf("%s\n", dest);
+	
+	return 0;
+}
