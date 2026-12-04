@@ -1,9 +1,9 @@
 # Programming in C Lab
 
-**Name:** Ishika Bajaj
-**PRN:** 26070521036
-**Institute:** Symbiosis Institute of Technology, Nagpur
-**Course:** Programming in C Lab (TEE7300P), Odd Semester 2026
+**Name:** Ishika Bajaj | 
+**PRN:** 26070521036 | 
+**Institute:** Symbiosis Institute of Technology, Nagpur | 
+**Course:** Programming in C Lab (TEE7300P), Odd Semester 2026 | 
 **Batch:** 2026-30 | **Section:** A
 
 Source codes, practical programs and course materials for the Programming in C lab.
