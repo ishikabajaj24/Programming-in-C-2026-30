@@ -1,8 +1,8 @@
-//Write a C program that demonstrates the use of logical operators (&&, ||, !) with dynamic input.
-//Prompt the user to enter two integer values and then use logical operators to determine the following:
-//-If both numbers are positive or not.
-//-If at least one number is equal to 5 or not.
-//-If the first number is not greater than 10 or not.
+/*Write a C program that demonstrates the use of logical operators (&&, ||, !) with dynamic input.
+Prompt the user to enter two integer values and then use logical operators to determine the following:
+If both numbers are positive or not.
+If at least one number is equal to 5 or not.
+If the first number is not greater than 10 or not.*/
 
 #include <stdio.h>
 int main() {
