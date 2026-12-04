@@ -6,7 +6,7 @@
 **Course:** Programming in C Lab (TEE7300P), Odd Semester 2026 | 
 **Batch:** 2026-30 | **Section:** A
 
-Source codes, practical programs and course materials for the Programming in C lab.
+A collection of C programs covering operators, control flow, arrays, strings, functions, structures, unions and pointers.
 
 ## Contents
 
